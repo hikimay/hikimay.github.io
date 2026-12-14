@@ -9,7 +9,7 @@ draft: false
 tags:
     - website
     - astro
-description: Builing a website.
+description: Building a website.
 ---
 
 I set up the website with [Astro](https://astro.build/) framework, using the [astropaper](https://astro.build/themes/details/astropaper/) theme.

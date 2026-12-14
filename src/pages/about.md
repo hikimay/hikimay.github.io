@@ -16,14 +16,14 @@ Currently, I am primarily interested in the intersection of machine learning and
 
 ### Work Experience
 
-- Resercher, Artificial Intelligence Laboratory, Fujitsu Limited, Japan <br> April 2021 -- Present
+- Researcher, Artificial Intelligence Laboratory, Fujitsu Limited, Japan <br> April 2021 -- Present
 - Visiting Scientist, RIKEN Center for Advanced Intelligence Project ([AIP](https://www.riken.jp/en/research/labs/aip/)) <br> April 2021 -- March 2022
 - Software Engineer, SoftBank Corp., Japan <br> April 2020 -- April 2021
 
 ### Education
 
 - Ph.D. student, Department of Mathematics, Graduate School of Mathematics, Kyushu University, Japan.<br>
-  Superviser: Prof. [Naoyuki Kamiyama](https://nkamiyama.github.io/website/) (Kyoto University)<br>
+  Supervisor: Prof. [Naoyuki Kamiyama](https://nkamiyama.github.io/website/) (Kyoto University)<br>
   April 2024 -- Present
 - Master of Informatics, Department of Applied Mathematics and Physics, Graduate School of Informatics, Kyoto University, Japan.<br>
   April 2018 -- March 2020

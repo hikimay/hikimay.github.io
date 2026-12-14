@@ -32,6 +32,8 @@ export default (post: CollectionEntry<"blog">) => {
 
       <div
         style={{
+          // 背後の影より手前に描くために必要
+          position: "relative",
           border: "4px solid #000",
           background: "#fefbfb",
           borderRadius: "4px",
@@ -73,13 +75,6 @@ export default (post: CollectionEntry<"blog">) => {
           >
             <span>
               by{" "}
-              <span
-                style={{
-                  color: "transparent",
-                }}
-              >
-                "
-              </span>
               <span style={{ overflow: "hidden", fontWeight: "bold" }}>
                 {post.data.author}
               </span>

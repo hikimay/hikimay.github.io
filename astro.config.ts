@@ -1,5 +1,5 @@
 import { defineConfig } from "astro/config";
-import tailwind from "@astrojs/tailwind";
+import { unified } from "@astrojs/markdown-remark";
 import react from "@astrojs/react";
 import remarkToc from "remark-toc";
 import remarkCollapse from "remark-collapse";
@@ -14,9 +14,6 @@ import katexMacros from './katex-macros.mjs';
 export default defineConfig({
   site: SITE.website,
   integrations: [
-    tailwind({
-      applyBaseStyles: false,
-    }),
     react(),
     sitemap(),
     partytown({
@@ -27,21 +24,27 @@ export default defineConfig({
     }),
   ],
   markdown: {
-    remarkPlugins: [
-      remarkMath,
-      remarkToc,
-      [
-        remarkCollapse,
-        {
-          test: "Table of contents",
-        },
-      ]
-    ],
-    rehypePlugins: [
-      [rehypeKatex, {
-        macros: katexMacros,
-      }]
-    ],
+    // remark / rehype プラグインを使うため unified() を指定する
+    processor: unified({
+      remarkPlugins: [
+        remarkMath,
+        remarkToc,
+        [
+          remarkCollapse,
+          {
+            test: "Table of contents",
+          },
+        ],
+      ],
+      rehypePlugins: [
+        [
+          rehypeKatex,
+          {
+            macros: katexMacros,
+          },
+        ],
+      ],
+    }),
     shikiConfig: {
       theme: "one-dark-pro",
       wrap: true,
@@ -53,4 +56,6 @@ export default defineConfig({
     },
   },
   scopedStyleStrategy: "where",
+  // Astro 7 の既定は空白を JSX 方式で詰めるため、従来の表示を維持する
+  compressHTML: true,
 });

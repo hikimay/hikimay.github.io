@@ -58,7 +58,7 @@ Object.assign(macros, {
     "\\card": "\\left\\lvert#1\\right\\rvert", // ||
     "\\norm": "\\left\\lVert#1\\right\\rVert",
     "\\set": "\\left\\{#1\\right\\}",
-    "\\redmiddle": "\\mathrel{}\\middle#1\\mathrel{}",
+    "\\relmiddle": "\\mathrel{}\\middle#1\\mathrel{}",
     "\\Set": "\\left\\{#1\\relmiddle|#2\\right\\}",
     // mathbb letters
     "\\RR": "\\mathbb{R}",
